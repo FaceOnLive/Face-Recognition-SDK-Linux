@@ -25,11 +25,40 @@ Self-hosted identity checks for AI agents via MCP and REST.
 
 # FaceOnLive Face Recognition SDK for Linux — 1:N Face Identification & Liveness, On-Premise
 
+<!-- faceonlive-overview:start -->
+<p align="center">
+<img src="https://img.shields.io/badge/platform-Linux-7A5BC4?style=flat-square&logo=linux&logoColor=white" alt="badge">
+<img src="https://img.shields.io/badge/runs-100%25_offline-2A1E3D?style=flat-square" alt="badge">
+<img src="https://img.shields.io/badge/liveness-passive-C0541A?style=flat-square" alt="badge">
+<img src="https://img.shields.io/badge/by-FaceOnLive-EC8A3A?style=flat-square" alt="badge">
+</p>
+
+On-premise **face recognition server for Linux**: face detection, 1:1 verification, **1:N face identification** and passive **liveness detection** behind a simple REST API. It runs fully offline on your own machine.
+
+| | |
+| --- | --- |
+| **Platform** | Linux |
+| **Integration** | REST API · Docker · Python |
+| **Deployment** | On-premise server — your hardware, your network |
+| **Website** | [faceonlive.com](https://faceonlive.com) · [solutions.faceonlive.si](https://solutions.faceonlive.si) |
+
+### Highlights
+
+- **Passive liveness detection** — one capture, no blinks or head turns; rejects photo, screen-replay and mask attacks
+- **Face recognition** — detection, 1:1 matching and 1:N identification against your own enrolled people
+- **Private by design** — offline, no cloud calls; biometric data stays on your device or server
+- **Production licensing** — license keys bound to your app id or machine code
+
+### Use cases
+
+eKYC and customer onboarding · access control and face attendance · visitor and workforce check-in · fraud prevention · presentation-attack detection.
+<!-- faceonlive-overview:end -->
+
 Jump: [Quick start](#quick-start) · [Get the runtime](#get-the-runtime) · [Start the API](#start-the-api) · [SDK License](#sdk-license) · [1:N identification](#1n-identification) · [Try it](#try-it) · [Setup on your own app](#setup-on-your-own-app) · [About SDK](#about-sdk)
 
 ## Quick start
 
-- [ ] **Native Linux:** download the runtime from Releases into `lib/cpu/`, then `./run.sh`
+- [ ] **Native Linux:** download the runtime from [Releases](https://github.com/FaceOnLive/Face-Recognition-SDK-Linux/releases) into `lib/cpu/`, then `./run.sh`
 - [ ] Confirm it is running: `curl -s http://127.0.0.1:8092/api/v1/health` (no license needed yet)
 - [ ] Contact FaceOnLive with your machine code for a license key, then `POST /api/v1/license/activate`
 - [ ] Enroll your people, then **identify any face against all of them** — [1:N identification](#1n-identification)
@@ -83,14 +112,14 @@ Both editions expose the same API and the same file layout, so you can switch be
 1. Go to the project folder:
 
    ```bash
-   cd FaceRecognition-Linux
+   cd Face-Recognition-SDK-Linux
    ```
 
-2. Download the Lite **or** Plus Linux archive from the release page above.
+2. Download the Lite **or** Plus Linux archive from the [release page](https://github.com/FaceOnLive/Face-Recognition-SDK-Linux/releases) above.
 3. Extract it and place the files **directly** in `lib/cpu/`, not in a subfolder:
 
    ```text
-   FaceRecognition-Linux/
+   Face-Recognition-SDK-Linux/
    └── lib/
        └── cpu/
            ├── libFaceEngine.so
