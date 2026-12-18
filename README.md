@@ -83,6 +83,11 @@ See the [hosted API option](https://solutions.faceonlive.si/hosted-api?utm_sourc
 | ID card, passport & driver license OCR (with document liveness) (Linux) | [ID-Card-Passport-Recognition-SDK-Linux](https://github.com/FaceOnLive/ID-Card-Passport-Recognition-SDK-Linux) |
 | ID document liveness & forensics (Linux) | [ID-Document-Liveness-Detection-SDK-Linux](https://github.com/FaceOnLive/ID-Document-Liveness-Detection-SDK-Linux) |
 | Deepfake detection (Linux) | [DeepFake-Detection-SDK-Linux](https://github.com/FaceOnLive/DeepFake-Detection-SDK-Linux) |
+| Face attendance system (open source) | [face-attendance-system](https://github.com/FaceOnLive/face-attendance-system) |
+| Face access control (open source) | [face-access-control](https://github.com/FaceOnLive/face-access-control) |
+| Docker Compose setup for the engines | [face-recognition-docker](https://github.com/FaceOnLive/face-recognition-docker) |
+| Python client for the Identity Hub API | [faceonlive-python](https://github.com/FaceOnLive/faceonlive-python) |
+| eKYC, liveness and ID verification guides | [kyc-guides](https://github.com/FaceOnLive/kyc-guides) |
 | Identity verification for AI agents (MCP) | [IDV-Agent](https://github.com/FaceOnLive/IDV-Agent) |
 
 **Next step:** [read the Linux docs](https://solutions.faceonlive.si/docs?utm_source=github&utm_medium=readme&utm_campaign=Face-Recognition-SDK-Linux#fr-linux) or [request a trial](https://solutions.faceonlive.si/?utm_source=github&utm_medium=readme&utm_campaign=Face-Recognition-SDK-Linux).
